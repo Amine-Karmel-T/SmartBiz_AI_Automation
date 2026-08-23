@@ -1,8 +1,6 @@
-# SmartBiz AI Automation V5.2 — Messagerie, vente, paiement et livraison
+# SmartBiz AI Automation — Messagerie, vente, paiement et livraison
 
 Application web multi-entreprise pour une PME de matériel informatique, avec gestion en **Ariary malagasy (MGA)**.
-
-Cette version corrige la messagerie, les actions qui semblaient cliquables sans fonctionner, la lecture des notifications et le parcours de confirmation du livreur. Elle ajoute aussi une interface de configuration pour WhatsApp Cloud API et Facebook Messenger, tout en conservant le design général du projet.
 
 ## Interfaces disponibles
 
@@ -15,7 +13,7 @@ Cette version corrige la messagerie, les actions qui semblaient cliquables sans 
 
 Mot de passe commun : `Demo1234!`
 
-## Corrections principales de la V5.2
+## Principales corrections et nouveautés
 
 - boîte de réception responsive inspirée d’une messagerie moderne ;
 - bouton d’envoi réellement relié à l’API, envoi optimiste et reprise en cas d’échec ;
